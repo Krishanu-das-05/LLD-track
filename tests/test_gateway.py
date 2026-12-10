@@ -1,5 +1,6 @@
 from app.cache import ResponseCache
 from app.gateway import cached_generate
+from app.providers import FakeProvider
 
 class FakeProvider:
     def __init__(self):
